@@ -1,0 +1,8 @@
+data/
+models/
+*.joblib
+*.pkl
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/

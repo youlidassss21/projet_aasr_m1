@@ -1,0 +1,16 @@
+Label,total,doublons,% doublons
+SSH-Patator,5897,2678,45.4
+PortScan,158930,68111,42.9
+FTP-Patator,7938,2005,25.3
+DoS Hulk,231073,58224,25.2
+BENIGN,2273097,199227,8.8
+DoS slowloris,5796,411,7.1
+DoS Slowhttptest,5499,271,4.9
+Web Attack - Brute Force,1507,37,2.5
+Bot,1966,13,0.7
+DoS GoldenEye,10293,7,0.1
+DDoS,128027,11,0.0
+Heartbleed,11,0,0.0
+Infiltration,36,0,0.0
+Web Attack - Sql Injection,21,0,0.0
+Web Attack - XSS,652,0,0.0

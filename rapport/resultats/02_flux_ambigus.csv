@@ -1,0 +1,4 @@
+étiquette dans le test,DoS,Normal,PortScan
+DoS,0,1,0
+Normal,7,0,50
+PortScan,0,3,0

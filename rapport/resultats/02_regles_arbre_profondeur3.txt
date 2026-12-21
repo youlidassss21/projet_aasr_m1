@@ -1,0 +1,22 @@
+|--- Flow Duration <= 131.50
+|   |--- PSH Flag Count <= 0.50
+|   |   |--- Destination Port <= 84.00
+|   |   |   |--- class: Brute Force
+|   |   |--- Destination Port >  84.00
+|   |   |   |--- class: Normal
+|   |--- PSH Flag Count >  0.50
+|   |   |--- Subflow Fwd Packets <= 1.50
+|   |   |   |--- class: PortScan
+|   |   |--- Subflow Fwd Packets >  1.50
+|   |   |   |--- class: Normal
+|--- Flow Duration >  131.50
+|   |--- Fwd Packet Length Max <= 20.50
+|   |   |--- Total Length of Fwd Packets <= 19.00
+|   |   |   |--- class: DoS
+|   |   |--- Total Length of Fwd Packets >  19.00
+|   |   |   |--- class: DDoS
+|   |--- Fwd Packet Length Max >  20.50
+|   |   |--- Bwd Packet Length Std <= 1302.45
+|   |   |   |--- class: Normal
+|   |   |--- Bwd Packet Length Std >  1302.45
+|   |   |   |--- class: DoS

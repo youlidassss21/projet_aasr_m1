@@ -1,0 +1,5 @@
+étape,lignes restantes,lignes retirées
+Lignes brutes,2830743,0
+Retrait manquants/infinis,2827876,2867
+Retrait doublons,2498185,329691
+Retrait Heartbleed/Infiltration,2498138,47

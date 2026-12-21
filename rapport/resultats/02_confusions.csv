@@ -1,0 +1,18 @@
+famille,prédiction,nombre
+Normal,Web Attack,771
+Normal,Bot,535
+Normal,DoS,397
+Normal,PortScan,258
+Normal,DDoS,62
+DoS,Normal,42
+Normal,Brute Force,40
+DoS,PortScan,8
+PortScan,Web Attack,7
+Bot,Normal,6
+DDoS,Normal,6
+PortScan,DoS,5
+DoS,Web Attack,3
+Brute Force,DoS,2
+DDoS,DoS,2
+Web Attack,DoS,2
+Web Attack,Normal,1

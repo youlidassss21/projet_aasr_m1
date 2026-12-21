@@ -1,0 +1,14 @@
+Label,flux_test,rappel
+Web Attack - XSS,159,0.9874
+Bot,487,0.9877
+DoS Slowhttptest,1305,0.99
+DoS slowloris,1318,0.9947
+BENIGN,518111,0.996
+DoS GoldenEye,2535,0.9964
+Web Attack - Brute Force,373,0.9973
+SSH-Patator,814,0.9975
+DoS Hulk,43278,0.9994
+PortScan,22674,0.9995
+DDoS,32004,0.9998
+FTP-Patator,1473,1.0
+Web Attack - Sql Injection,4,1.0
