@@ -69,4 +69,4 @@ jupyter nbconvert --to notebook --execute --inplace 02_modeles.ipynb
 
 - Données : Sharafaldin, Habibi Lashkari, Ghorbani, *Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization*, ICISSP 2018.
 - Bibliothèques : pandas, NumPy, scikit-learn, matplotlib, seaborn.
-- Le code des notebooks a été écrit avec l'aide d'un assistant de programmation (Claude), puis relu, exécuté et vérifié par le binôme.
+
