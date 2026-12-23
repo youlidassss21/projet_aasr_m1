@@ -17,10 +17,8 @@ Projet_AASR/
 │   ├── 01_exploration.ipynb    # exploration, nettoyage, familles, visualisations
 │   └── 02_modeles.ipynb        # déséquilibre, sélection de variables, 3 modèles, évaluation, vérifications
 ├── rapport/
-│   ├── latex/                  # source LaTeX du rapport
 │   ├── figures/                # toutes les figures (png) produites par les notebooks
 │   └── resultats/              # toutes les tables (csv) produites par les notebooks
-├── models/                     # modèle final (.joblib), non versionné
 ├── requirements.txt
 └── README.md
 ```
